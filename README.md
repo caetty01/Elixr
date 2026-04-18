@@ -1,20 +1,20 @@
 # Elixr
 
-Elixr is the Ryzen Singularity migration of the original Ethernaut-style smart contract wargame.
+Elixr is the RiseIn platform migration of the original Ethernaut-style smart contract wargame.
 
-The goal of this repository is to port contract logic, deployment flows, and challenge mechanics from the historical Solidity/EVM implementation to the Ryzen Singularity stack while preserving level intent and gameplay flow.
+The goal of this repository is to port contract logic, deployment flows, and challenge mechanics from the historical Solidity/EVM implementation to the RiseIn stack (Singularity, Aptos, and related chains) while preserving level intent and gameplay flow.
 
 ## Migration Status
 
 This repository is currently in migration mode.
 
-- Existing Solidity-era assets are being replaced with Ryzen Singularity-native equivalents.
-- Build, deployment, and test workflows are being moved from EVM tooling to Ryzen Singularity tooling.
+- Existing Solidity-era assets are being replaced with RiseIn-native equivalents (Move modules for Singularity/Aptos).
+- Build, deployment, and test workflows are being moved from EVM tooling to RiseIn ecosystem tooling.
 - Frontend and scripting integration are being updated to consume the new contract interfaces.
 
 ## Project Goals
 
-- Preserve challenge semantics while adapting to Ryzen Singularity execution and security models.
+- Preserve challenge semantics while adapting to RiseIn (Singularity/Aptos) execution and security models.
 - Remove legacy Solidity and Foundry assumptions from the long-term code path.
 - Keep project structure organized so each level can be iterated and validated independently.
 
@@ -36,26 +36,26 @@ During migration, commands and setup may evolve.
 
    Set at least:
 
-   - `RYZEN_SINGULARITY_NODE_URL`
-   - `RYZEN_SINGULARITY_ACCOUNT_ADDRESS`
-   - `RYZEN_SINGULARITY_ACCOUNT_PRIVATE_KEY`
+   - `RISEIN_NETWORK_URL`
+   - `RISEIN_ACCOUNT_ADDRESS`
+   - `RISEIN_ACCOUNT_PRIVATE_KEY`
 
-3. Build Ryzen Singularity contracts:
+3. Build RiseIn contracts:
 
    ```bash
-   yarn build:ryzen
+   yarn build:risein
    ```
 
-4. Run Ryzen Singularity tests:
+4. Run RiseIn tests:
 
    ```bash
-   yarn test:ryzen
+   yarn test:risein
    ```
 
-5. Deploy Ryzen Singularity contracts:
+5. Deploy RiseIn contracts:
 
    ```bash
-   yarn deploy:ryzen
+   yarn deploy:risein
    ```
 
 6. Run frontend locally:
@@ -64,14 +64,14 @@ During migration, commands and setup may evolve.
    yarn start:ethernaut
    ```
 
-7. Track migration changes and contract porting inside `contracts/ryzen` and `client/scripts`.
+7. Track migration changes and contract porting inside `contracts/risein` and `client/scripts`.
 
 ## Commands
 
-- `yarn build:ryzen`: build Ryzen Singularity contract package
-- `yarn test:ryzen`: run Ryzen Singularity contract tests
-- `yarn deploy:ryzen`: deploy Ryzen Singularity contracts and sync deployment metadata
-- `yarn network`: run Ryzen Singularity local network helper flow
+- `yarn build:risein`: build RiseIn contract package (Move modules for Singularity/Aptos)
+- `yarn test:risein`: run RiseIn contract tests
+- `yarn deploy:risein`: deploy RiseIn contracts and sync deployment metadata
+- `yarn network`: run RiseIn local network helper flow
 
 Legacy EVM compatibility commands are currently available with `yarn evm:*` prefixes during transition.
 

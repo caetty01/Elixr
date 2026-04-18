@@ -1,0 +1,10 @@
+{
+  "risein": {
+    "network": "singularity",
+    "nodeUrl": "http://localhost:8080",
+    "accountAddress": "0x0",
+    "package": "elixr_risein",
+    "module": "elixr::ethernaut_registry",
+    "migratedAt": "2026-04-18T14:17:03.662Z"
+  }
+}

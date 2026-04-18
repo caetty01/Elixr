@@ -1,11 +1,11 @@
-## Ryzen Singularity Contracts
+## RiseIn Contracts
 
-This directory now tracks the Ryzen Singularity migration path for Elixr contracts.
+This directory now tracks the RiseIn platform migration path for Elixr contracts.
 
 ## Structure
 
-- `ryzen/Move.toml`: Move package manifest for Ryzen Singularity modules.
-- `ryzen/sources`: Ryzen Singularity module sources.
+- `risein/Move.toml`: Move package manifest for RiseIn (Singularity/Aptos) modules.
+- `risein/sources`: RiseIn module sources (Move).
 - `src`: Legacy Solidity sources retained temporarily while migration is in progress.
 
 ## Usage
@@ -13,12 +13,12 @@ This directory now tracks the Ryzen Singularity migration path for Elixr contrac
 Use root-level scripts for migration-safe workflows:
 
 ```shell
-yarn build:ryzen
-yarn test:ryzen
-yarn deploy:ryzen
+yarn build:risein
+yarn test:risein
+yarn deploy:risein
 ```
 
-For local Ryzen Singularity network setup:
+For local RiseIn network setup:
 
 ```shell
 yarn network
@@ -27,4 +27,4 @@ yarn network
 ## Notes
 
 - Legacy EVM commands are still available via `yarn evm:*` scripts only for migration comparison.
-- New development should target `contracts/ryzen` first.
+- New development should target `contracts/risein` first.
