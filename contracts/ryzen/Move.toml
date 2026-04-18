@@ -1,0 +1,10 @@
+[package]
+name = "elixr_ryzen"
+version = "0.1.0"
+license = "MIT"
+authors = ["Elixr"]
+
+[addresses]
+elixr = "0x42"
+
+[dependencies]

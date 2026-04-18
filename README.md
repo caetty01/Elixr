@@ -28,13 +28,52 @@ During migration, commands and setup may evolve.
    yarn install
    ```
 
-2. Run frontend locally:
+2. Configure environment:
+
+   ```bash
+   cp .env-sample .env
+   ```
+
+   Set at least:
+
+   - `RYZEN_SINGULARITY_NODE_URL`
+   - `RYZEN_SINGULARITY_ACCOUNT_ADDRESS`
+   - `RYZEN_SINGULARITY_ACCOUNT_PRIVATE_KEY`
+
+3. Build Ryzen Singularity contracts:
+
+   ```bash
+   yarn build:ryzen
+   ```
+
+4. Run Ryzen Singularity tests:
+
+   ```bash
+   yarn test:ryzen
+   ```
+
+5. Deploy Ryzen Singularity contracts:
+
+   ```bash
+   yarn deploy:ryzen
+   ```
+
+6. Run frontend locally:
 
    ```bash
    yarn start:ethernaut
    ```
 
-3. Track migration changes and contract porting inside the `contracts` and `client/scripts` directories.
+7. Track migration changes and contract porting inside `contracts/ryzen` and `client/scripts`.
+
+## Commands
+
+- `yarn build:ryzen`: build Ryzen Singularity contract package
+- `yarn test:ryzen`: run Ryzen Singularity contract tests
+- `yarn deploy:ryzen`: deploy Ryzen Singularity contracts and sync deployment metadata
+- `yarn network`: run Ryzen Singularity local network helper flow
+
+Legacy EVM compatibility commands are currently available with `yarn evm:*` prefixes during transition.
 
 ## Contributing
 
